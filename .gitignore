@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 env/
 logs/api-burn.json
+builds/memanto/
+.n8n-env
