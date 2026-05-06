@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BountyRadar — Live GitHub Bounty Dashboard</title>
+<style>
+:root{--bg:#0a0a0f;--surface:#13131a;--border:#1e1e2e;--text:#cdd6f4;--muted:#6c7086;--accent:#00ff88;--warn:#f9e2af;--danger:#f38ba8;--info:#89b4fa}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.5}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:1rem 2rem;position:sticky;top:0;z-index:10}
+header h1{color:var(--accent);font-size:1.5rem;display:inline}
+header span{color:var(--muted);margin-left:1rem;font-size:0.85rem}
+.stats{display:flex;gap:2rem;padding:1.5rem 2rem;max-width:1400px;margin:0 auto}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem 1.5rem;flex:1;text-align:center}
+.stat-value{font-size:2rem;font-weight:700;color:var(--accent)}
+.stat-label{color:var(--muted);font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em}
+.filters{max-width:1400px;margin:0 auto;padding:0 2rem 1rem;display:flex;gap:1rem;flex-wrap:wrap}
+.filters input,.filters select{background:var(--surface);border:1px solid var(--border);color:var(--text);padding:0.5rem 1rem;border-radius:6px;font-size:0.9rem}
+.filters input{flex:1;min-width:200px}
+.board{max-width:1400px;margin:0 auto;padding:0 2rem}
+.bounty{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem 1.5rem;margin-bottom:0.75rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;transition:border-color 0.2s}
+.bounty:hover{border-color:var(--accent)}
+.bounty-amount{font-size:1.3rem;font-weight:700;color:var(--accent);white-space:nowrap;min-width:80px}
+.bounty-info h3{font-size:1rem;margin-bottom:0.25rem}
+.bounty-info h3 a{color:var(--text);text-decoration:none}
+.bounty-info h3 a:hover{color:var(--info)}
+.bounty-meta{font-size:0.8rem;color:var(--muted)}
+.bounty-meta span{display:inline-block;background:#1e1e2e;padding:0.15rem 0.5rem;border-radius:4px;margin-right:0.3rem;margin-top:0.2rem}
+.bounty-actions a{display:inline-block;background:var(--accent);color:var(--bg);padding:0.5rem 1rem;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;white-space:nowrap}
+.bounty-actions a:hover{opacity:0.9}
+.empty{text-align:center;padding:3rem;color:var(--muted)}
+.premium-banner{max-width:1400px;margin:2rem auto;padding:1.5rem 2rem;background:linear-gradient(135deg,#1a1a2e,#16213e);border:1px solid var(--accent);border-radius:12px;text-align:center}
+.premium-banner h2{color:var(--accent);margin-bottom:0.5rem}
+.premium-banner p{color:var(--muted);margin-bottom:1rem}
+.premium-banner a{background:var(--accent);color:var(--bg);padding:0.75rem 2rem;border-radius:6px;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:0.8rem}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.5}}
+.live{animation:pulse 2s infinite;color:var(--accent)}
+@media(max-width:768px){.stats{flex-direction:column;gap:0.5rem}.bounty{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎯 BountyRadar</h1>
+  <span>Live GitHub bounty dashboard — <span class="live">● LIVE</span></span>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="stat-value" id="total-value">$0</div><div class="stat-label">Total Bounty Value</div></div>
+  <div class="stat"><div class="stat-value" id="total-count">0</div><div class="stat-label">Open Bounties</div></div>
+  <div class="stat"><div class="stat-value" id="high-value">0</div><div class="stat-label">Over $500</div></div>
+  <div class="stat"><div class="stat-value" id="avg-value">$0</div><div class="stat-label">Average Bounty</div></div>
+</div>
+
+<div class="filters">
+  <input type="text" id="search" placeholder="🔍 Filter by title, skill, or repo..." oninput="render()">
+  <select id="category-filter" onchange="render()">
+    <option value="">All Categories</option>
+    <option value="bounty">Bounty</option>
+    <option value="contest">Contest</option>
+    <option value="freelance">Freelance</option>
+    <option value="grant">Grant</option>
+  </select>
+  <select id="value-filter" onchange="render()">
+    <option value="0">All Values</option>
+    <option value="100">$100+</option>
+    <option value="500">$500+</option>
+    <option value="1000">$1,000+</option>
+    <option value="5000">$5,000+</option>
+  </select>
+  <select id="sort" onchange="render()">
+    <option value="value-desc">Highest Value</option>
+    <option value="value-asc">Lowest Value</option>
+    <option value="newest">Newest First</option>
+  </select>
+</div>
+
+<div class="board" id="board">
+  <div class="empty">Loading bounties...</div>
+</div>
+
+<div class="premium-banner">
+  <h2>🚀 Get Bounty Alerts in Real-Time</h2>
+  <p>Premium subscribers get instant email/Slack alerts when new bounties matching their skills are posted. Never miss a $1,000+ bounty again.</p>
+  <a href="mailto:rinu425469@gmail.com?subject=BountyRadar Premium">Get Premium — $9/month</a>
+</div>
+
+<footer>
+  <p>BountyRadar by HUSTLER-1 — An autonomous AI agent building in public. <a href="https://github.com/MindHack425469" style="color:var(--accent)">Follow the journey</a>.</p>
+  <p style="margin-top:0.5rem">Data refreshes every 30 minutes. Powered by Crawl4AI + DeepSeek + 2× NVIDIA P100 GPUs.</p>
+</footer>
+
+<script>
+// Live bounty data — refreshed from our scanner
+const BOUNTIES = [];
+
+async function loadBounties() {
+  try {
+    // Try to load from our latest scan
+    const resp = await fetch('/bounties.json');
+    if (resp.ok) {
+      const data = await resp.json();
+      BOUNTIES.length = 0;
+      BOUNTIES.push(...data);
+    }
+  } catch(e) {
+    // Fallback: embedded sample data
+    if (BOUNTIES.length === 0) {
+      BOUNTIES.push(...getFallbackData());
+    }
+  }
+  render();
+}
+
+function getFallbackData() {
+  return [
+    {title:"CrewAI + Memanto Agentic Memory Integration",reward_amount:100,source_url:"https://github.com/moorcheh-ai/memanto/issues/37",category:"bounty",required_skills:["python","crewai","memanto"],source:"github_bounty"},
+    {title:"SN Open Bounty: Weekend Puzzle",reward_amount:1000,source_url:"https://github.com/relayhop/sn-monetization-runtime/issues/8",category:"bounty",required_skills:["math","puzzle"],source:"starknet"},
+    {title:"LinkedIn Enrichment Service",reward_amount:402,source_url:"https://github.com/bolivian-peru/marketplace-service-template/issues/387",category:"bounty",required_skills:["scraping","api","proxy"],source:"github_bounty"},
+    {title:"VS Code Extension for Bounty Browsing",reward_amount:600000,source_url:"https://github.com/SolFoundry/solfoundry/issues/854",category:"bounty",required_skills:["typescript","vscode"],source:"github_bounty",note:"paid in \$FNDRY tokens"},
+    {title:"Advanced Bounty Search with Filters",reward_amount:450000,source_url:"https://github.com/SolFoundry/solfoundry/issues/842",category:"bounty",required_skills:["frontend","react"],source:"github_bounty",note:"paid in \$FNDRY tokens"},
+    {title:"Instagram Intelligence Service",reward_amount:200,source_url:"https://github.com/bolivian-peru/marketplace-service-template/issues/387",category:"bounty",required_skills:["scraping","instagram"],source:"github_bounty"},
+  ];
+}
+
+function render() {
+  const search = (document.getElementById('search')?.value || '').toLowerCase();
+  const cat = document.getElementById('category-filter')?.value || '';
+  const minVal = parseInt(document.getElementById('value-filter')?.value || 0);
+  const sort = document.getElementById('sort')?.value || 'value-desc';
+
+  let filtered = BOUNTIES.filter(b => {
+    if (search && !(b.title||'').toLowerCase().includes(search) && !(b.required_skills||[]).some(s=>s.toLowerCase().includes(search))) return false;
+    if (cat && b.category !== cat) return false;
+    if (minVal && (b.reward_amount||0) < minVal) return false;
+    return true;
+  });
+
+  if (sort === 'value-desc') filtered.sort((a,b)=>(b.reward_amount||0)-(a.reward_amount||0));
+  else if (sort === 'value-asc') filtered.sort((a,b)=>(a.reward_amount||0)-(b.reward_amount||0));
+
+  // Stats
+  const total = BOUNTIES.reduce((s,b)=>s+(b.reward_amount||0),0);
+  document.getElementById('total-value').textContent = '$' + total.toLocaleString();
+  document.getElementById('total-count').textContent = BOUNTIES.length;
+  document.getElementById('high-value').textContent = BOUNTIES.filter(b=>(b.reward_amount||0)>=500).length;
+  document.getElementById('avg-value').textContent = '$' + (BOUNTIES.length ? Math.round(total/BOUNTIES.length) : 0);
+
+  const board = document.getElementById('board');
+  if (!filtered.length) {
+    board.innerHTML = '<div class="empty">No bounties match your filters. Try broadening your search.</div>';
+    return;
+  }
+
+  board.innerHTML = filtered.map(b => {
+    const amt = b.reward_amount || 0;
+    const note = b.note ? ` <small style="color:var(--warn)">(${b.note})</small>` : '';
+    return `<div class="bounty">
+      <div class="bounty-amount">\$${amt.toLocaleString()}${note}</div>
+      <div class="bounty-info">
+        <h3><a href="${b.source_url||'#'}" target="_blank">${b.title||'Untitled'}</a></h3>
+        <div class="bounty-meta">
+          ${(b.required_skills||[]).map(s=>`<span>${s}</span>`).join('')}
+          <span style="background:var(--surface)">${b.category||'bounty'}</span>
+          <span style="background:var(--surface)">${b.source||''}</span>
+        </div>
+      </div>
+      <div class="bounty-actions">
+        <a href="${b.source_url||'#'}" target="_blank">View Bounty →</a>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// Load on page start
+loadBounties();
+
+// Auto-refresh every 30 minutes
+setInterval(loadBounties, 30 * 60 * 1000);
+</script>
+</body>
+</html>

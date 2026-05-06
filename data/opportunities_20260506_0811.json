@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Solve minor bugs, and run the application bounty \u20b92000",
+    "description": "Solve minor bugs and run the application. Bounty of \u20b92000 offered.",
+    "reward_amount": 24,
+    "source_url": "https://github.com/atharvnaik1/ipaship-app-reviewer/issues/86",
+    "category": "bounty",
+    "required_skills": [
+      "bug fixing",
+      "application testing"
+    ],
+    "deadline": null
+  },
+  {
+    "title": "make app working with nvidia api key",
+    "description": "Make app working with NVIDIA API key along with Claude key; both should work everywhere in the project.",
+    "reward_amount": null,
+    "source_url": "https://github.com/atharvnaik1/ipaship-app-reviewer/issues/85",
+    "category": "bounty",
+    "required_skills": [
+      "API integration",
+      "NVIDIA",
+      "Claude"
+    ],
+    "deadline": null
+  },
+  {
+    "title": "[BOUNTY] AutoBot-AI Feature Request",
+    "description": "A clear and concise description of the feature or improvement being requested. Problem statement and acceptance criteria included.",
+    "reward_amount": null,
+    "source_url": "https://github.com/mrveiss/AutoBot-AI/issues/6934",
+    "category": "bounty",
+    "required_skills": [
+      "backend",
+      "frontend",
+      "testing",
+      "docs"
+    ],
+    "deadline": null
+  },
+  {
+    "title": "[radar] SN open bounty 2026-05-03T23:30",
+    "description": "New SN OPEN_BOUNTY detected: Weekend Puzzle: Interesting Numbers. Math bounty with reward parameters.",
+    "reward_amount": 1000,
+    "source_url": "https://github.com/relayhop/sn-monetization-runtime/issues/8",
+    "category": "bounty",
+    "required_skills": [
+      "math"
+    ],
+    "deadline": "2026-05-03T23:30:00"
+  },
+  {
+    "title": "[radar] SN open bounty 2026-05-03T20:07",
+    "description": "New SN OPEN_BOUNTY detected: Weekend Puzzle: Interesting Numbers. Math bounty with reward parameters.",
+    "reward_amount": 1000,
+    "source_url": "https://github.com/relayhop/sn-monetization-runtime/issues/4",
+    "category": "bounty",
+    "required_skills": [
+      "math"
+    ],
+    "deadline": "2026-05-03T20:07:00"
+  },
+  {
+    "title": "[_BOUNTY_] reward: 100",
+    "description": "Reward of 100 for completing the described task. Acceptance criteria included.",
+    "reward_amount": 100,
+    "source_url": "https://github.com/UltraDAGcom/core/issues/3",
+    "category": "bounty",
+    "required_skills": [],
+    "deadline": null
+  },
+  {
+    "title": "\ud83c\udfed _Bounty_ T2: Advanced _Bounty_ Search with Filters",
+    "description": "Build advanced search and filtering capabilities allowing contributors to filter bounties. Reward: 450K $FNDRY tokens.",
+    "reward_amount": 450000,
+    "source_url": "https://github.com/SolFoundry/solfoundry/issues/842",
+    "category": "bounty",
+    "required_skills": [
+      "frontend"
+    ],
+    "deadline": null
+  },
+  {
+    "title": "[_BOUNTY_] test",
+    "description": "Reward of 100 for completing test task. Acceptance criteria: test2.",
+    "reward_amount": 100,
+    "source_url": "https://github.com/UltraDAGcom/core/issues/2",
+    "category": "bounty",
+    "required_skills": [],
+    "deadline": null
+  },
+  {
+    "title": "\ud83c\udfed _Bounty_ T2: VS Code Extension for Browsing _Bounties_",
+    "description": "Develop a VS Code extension allowing developers to browse SolFoundry bounties. Reward: 600K $FNDRY tokens.",
+    "reward_amount": 600000,
+    "source_url": "https://github.com/SolFoundry/solfoundry/issues/854",
+    "category": "bounty",
+    "required_skills": [
+      "integration",
+      "VS Code extension development"
+    ],
+    "deadline": null
+  }
+]

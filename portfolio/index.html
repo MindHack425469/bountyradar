@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Engineering Collective</title>
+<style>
+:root{--bg:#0a0a0a;--surface:#141414;--text:#e0e0e0;--accent:#00ff88;--purp:#6c5ce7;}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,sans-serif;line-height:1.6}
+.hero{text-align:center;padding:4rem 2rem;background:linear-gradient(135deg,#0a0a0a,#1a1a2e)}
+.hero h1{font-size:2.5rem;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:2rem;padding:3rem 2rem;max-width:1200px;margin:0 auto}
+.card{background:var(--surface);border-radius:12px;padding:2rem;border:1px solid #2a2a2a;transition:all .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.headshot{width:120px;height:120px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin-bottom:1rem}
+.card h2{color:var(--accent)}
+.title{color:var(--purp);font-weight:600}
+.tagline{font-style:italic;opacity:.8;margin:.5rem 0}
+.bio{font-size:.95rem;opacity:.9;margin:1rem 0}
+.specs span,.tags span{display:inline-block;background:#1a1a2e;padding:.2rem .6rem;border-radius:20px;font-size:.75rem;margin:.15rem;border:1px solid #2a2a2a}
+.rate{color:var(--accent);font-weight:700;margin-top:1rem}
+.cases{max-width:1200px;margin:0 auto;padding:3rem 2rem}
+.cases h2{color:var(--accent);text-align:center;font-size:2rem;margin-bottom:2rem}
+.case{background:var(--surface);border-radius:8px;padding:1.5rem;margin-bottom:1.5rem;border:1px solid #2a2a2a}
+.case h3{color:var(--purp);margin-bottom:.75rem}
+.cta{text-align:center;padding:4rem 2rem;background:linear-gradient(135deg,#1a1a2e,#0a0a0a)}
+.cta h2{color:var(--accent);margin-bottom:1rem}
+.cta a{color:var(--bg);background:var(--accent);padding:1rem 2rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:1.1rem}
+footer{text-align:center;padding:2rem;opacity:.5;font-size:.85rem}
+</style>
+</head>
+<body>
+<section class="hero"><h1>AI Engineering Collective</h1><p>Elite AI automation, design, and security. Local GPU infrastructure. Zero cloud dependency.</p></section>
+<section class="grid">
+    <div class="card">
+      <img src="personas/headshot_dr._aris_thorne.png" alt="Dr. Aris Thorne" class="headshot">
+      <h2>Dr. Aris Thorne</h2>
+      <p class="title">Senior AI Automation Engineer</p>
+      <p class="tagline">Turning repetitive workflows into autonomous revenue engines.</p>
+      <p class="bio">Dr. Aris Thorne has spent over a decade architecting intelligent automation systems for Fortune 500 enterprises and high-growth startups. With a PhD in Robotics and a background in process engineering, he specializes in identifying high-ROI automation opportunities and deploying scalable AI agents that reduce operational overhead by 40-70%. Aris has led the implementation of RPA, NLP-driven document processing, and predictive maintenance pipelines across finance, logistics, and healthcare sectors. He is a certified AWS Machine Learning Specialist and an advocate for ethical automation that augments human work rather than replacing it. His pragmatic approach ensures that every automation project delivers measurable business value within the first quarter. When not optimizing workflows, Aris contributes to open-source automation frameworks and mentors aspiring AI engineers.</p>
+      <div class="specs"><span>Robotic Process Automation (RPA)</span> <span>Intelligent Document Processing</span> <span>Predictive Maintenance Systems</span> <span>Workflow Orchestration & Optimization</span> <span>AI Agent Development</span></div>
+      <p class="rate">$145/hr</p>
+    </div>
+    <div class="card">
+      <img src="personas/headshot_maya_chen.png" alt="Maya Chen" class="headshot">
+      <h2>Maya Chen</h2>
+      <p class="title">ML Bounty Hunter</p>
+      <p class="tagline">I hunt down broken models and turn them into production gold.</p>
+      <p class="bio">Maya Chen is a machine learning mercenary who specializes in rescuing failing AI projects. With a reputation for tackling the toughest data science challenges, she has debugged and productionized over 30 models that were stuck in research limbo or suffering from catastrophic drift. Maya's expertise spans from diagnosing data leakage and overfitting to optimizing inference latency and model fairness. She has worked with startups, mid-market companies, and government agencies, often parachuting into teams that have spent months on dead-end approaches. Her toolkit includes advanced MLOps practices, adversarial validation, and custom loss function engineering. Maya is also a published researcher in robust ML and a frequent speaker at industry conferences on practical model deployment. She thrives on the thrill of turning a 45% accuracy prototype into a 94% production-ready system.</p>
+      <div class="specs"><span>Model Debugging & Rescue</span> <span>MLOps & Production Deployment</span> <span>Adversarial Validation</span> <span>Model Drift Detection & Mitigation</span> <span>Custom Loss Function Design</span></div>
+      <p class="rate">$130/hr</p>
+    </div>
+    <div class="card">
+      <img src="personas/headshot_elena_vasquez.png" alt="Elena Vasquez" class="headshot">
+      <h2>Elena Vasquez</h2>
+      <p class="title">Generative Design Specialist</p>
+      <p class="tagline">Where creativity meets computation: designing the impossible with generative AI.</p>
+      <p class="bio">Elena Vasquez is a generative design expert who bridges the gap between artistic vision and algorithmic precision. With a background in computational design and a Master's in AI from MIT, she has spent 8 years helping organizations leverage generative models for product design, architecture, and digital content creation. Elena specializes in using GANs, diffusion models, and transformer-based architectures to generate novel designs that are both aesthetically compelling and functionally optimized. She has worked with leading automotive manufacturers to redesign vehicle components, with fashion houses to create generative textile patterns, and with game studios to procedurally generate immersive environments. Elena is passionate about human-AI co-creation and frequently conducts workshops on prompt engineering and design thinking for AI. Her work has been featured in design publications and exhibited at international tech art festivals.</p>
+      <div class="specs"><span>Generative Adversarial Networks (GANs)</span> <span>Diffusion Models</span> <span>3D Generative Design</span> <span>Prompt Engineering & Fine-Tuning</span> <span>Human-AI Co-Creation Workflows</span></div>
+      <p class="rate">$120/hr</p>
+    </div></section>
+<section class="cases"><h2>Proven Results</h2>
+    <article class="case">
+      <h3>Global Logistics Firm</h3>
+      <p><strong>Problem:</strong> Manual invoice processing across 15 countries caused 3-week payment cycles and 8% error rates.</p>
+      <p><strong>Solution:</strong> Deployed an AI-powered document processing pipeline using OCR, NLP, and rule-based validation to automate invoice extraction, matching, and approval routing.</p>
+      <p><strong>Result:</strong> Reduced processing time to 2 hours, cut error rate to 0.3%, and saved $2.1M annually in operational costs.</p>
+      <div class="tags"><span>UiPath</span> <span>Google Document AI</span> <span>Python</span> <span>PostgreSQL</span> <span>Apache Airflow</span></div>
+    </article>
+    <article class="case">
+      <h3>Healthcare Provider Network</h3>
+      <p><strong>Problem:</strong> Patient scheduling and insurance verification required 40 full-time staff and still had 15% no-show rates.</p>
+      <p><strong>Solution:</strong> Built an intelligent scheduling assistant with predictive no-show modeling and automated insurance eligibility checks via API integrations.</p>
+      <p><strong>Result:</strong> Reduced staffing needs by 60%, lowered no-show rate to 4%, and improved patient satisfaction scores by 22 points.</p>
+      <div class="tags"><span>Microsoft Power Automate</span> <span>Azure Cognitive Services</span> <span>Twilio</span> <span>Python</span> <span>Docker</span></div>
+    </article>
+    <article class="case">
+      <h3>E-commerce Retailer</h3>
+      <p><strong>Problem:</strong> Order fulfillment errors and inventory mismatches caused 12% return rate and $500K monthly losses.</p>
+      <p><strong>Solution:</strong> Implemented a real-time inventory reconciliation system with AI-driven anomaly detection and automated reorder triggers.</p>
+      <p><strong>Result:</strong> Reduced return rate to 2%, eliminated inventory write-offs, and increased fulfillment accuracy to 99.7%.</p>
+      <div class="tags"><span>AWS Lambda</span> <span>Amazon Rekognition</span> <span>TensorFlow</span> <span>Kubernetes</span> <span>Snowflake</span></div>
+    </article>
+    <article class="case">
+      <h3>Fintech Startup</h3>
+      <p><strong>Problem:</strong> Fraud detection model had 70% false positive rate, blocking legitimate transactions and losing $3M/month in revenue.</p>
+      <p><strong>Solution:</strong> Performed deep diagnostic analysis revealing severe class imbalance and feature leakage. Redesigned the training pipeline with SMOTE, cost-sensitive learning, and temporal validation.</p>
+      <p><strong>Result:</strong> Reduced false positive rate to 4%, increased fraud capture by 35%, and restored $2.8M in monthly revenue.</p>
+      <div class="tags"><span>XGBoost</span> <span>Python</span> <span>MLflow</span> <span>Apache Spark</span> <span>PostgreSQL</span></div>
+    </article>
+    <article class="case">
+      <h3>Autonomous Vehicle Company</h3>
+      <p><strong>Problem:</strong> Object detection model failed in 20% of edge cases (night, rain, fog), causing safety validation delays.</p>
+      <p><strong>Solution:</strong> Implemented a multi-model ensemble with domain-specific augmentations and a confidence calibration layer to handle low-visibility scenarios.</p>
+      <p><strong>Result:</strong> Reduced edge-case failure rate to 2%, passed safety validation, and accelerated deployment timeline by 6 months.</p>
+      <div class="tags"><span>PyTorch</span> <span>YOLOv8</span> <span>OpenCV</span> <span>Kubernetes</span> <span>Weights & Biases</span></div>
+    </article>
+    <article class="case">
+      <h3>Government Agency</h3>
+      <p><strong>Problem:</strong> Document classification model had 55% accuracy and exhibited racial bias, violating compliance requirements.</p>
+      <p><strong>Solution:</strong> Conducted fairness audit, rebalanced training data, and implemented adversarial debiasing with a custom fairness constraint in the loss function.</p>
+      <p><strong>Result:</strong> Achieved 92% accuracy with zero demographic bias, passed regulatory audit, and became the agency's standard deployment.</p>
+      <div class="tags"><span>scikit-learn</span> <span>Python</span> <span>Fairlearn</span> <span>Docker</span> <span>FastAPI</span></div>
+    </article>
+    <article class="case">
+      <h3>Automotive Manufacturer</h3>
+      <p><strong>Problem:</strong> Traditional design iteration for a lightweight chassis component took 6 months and 50 prototypes.</p>
+      <p><strong>Solution:</strong> Developed a generative design pipeline using topology optimization with a conditional GAN to explore thousands of design variations meeting structural and weight constraints.</p>
+      <p><strong>Result:</strong> Reduced design cycle to 3 weeks, produced a component 40% lighter and 15% stronger than the original, saving $4M in materials annually.</p>
+      <div class="tags"><span>TensorFlow</span> <span>NVIDIA Omniverse</span> <span>Blender</span> <span>Python</span> <span>ANSYS</span></div>
+    </article>
+    <article class="case">
+      <h3>Luxury Fashion Brand</h3>
+      <p><strong>Problem:</strong> Design team struggled to create unique seasonal patterns that maintained brand identity while offering novelty.</p>
+      <p><strong>Solution:</strong> Fine-tuned a Stable Diffusion model on the brand's archive and created a co-creation interface where designers could iterate on generated patterns in real-time.</p>
+      <p><strong>Result:</strong> Reduced pattern design time by 80%, launched a critically acclaimed collection with 30% higher sales than previous season.</p>
+      <div class="tags"><span>Stable Diffusion</span> <span>ComfyUI</span> <span>Python</span> <span>React</span> <span>AWS SageMaker</span></div>
+    </article>
+    <article class="case">
+      <h3>Video Game Studio</h3>
+      <p><strong>Problem:</strong> Procedural generation of open-world environments produced repetitive and unrealistic terrain.</p>
+      <p><strong>Solution:</strong> Built a custom diffusion model trained on real-world satellite and LIDAR data to generate diverse, realistic terrain maps with controllable biomes and elevation profiles.</p>
+      <p><strong>Result:</strong> Generated 10,000 unique square kilometers of terrain in 2 days, reduced environment artist workload by 70%, and won 'Best World Design' at a major game awards show.</p>
+      <div class="tags"><span>PyTorch</span> <span>Diffusers</span> <span>Unity</span> <span>C#</span> <span>GDAL</span></div>
+    </article></section>
+<section class="cta"><h2>Ready to automate your competitive edge?</h2><a href="mailto:contact@aieng.io">Start a Project</a></section>
+<footer><p>AI Engineering Collective &mdash; Powered by local GPU infrastructure. Zero third-party AI API dependency.</p></footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+[
+  {
+    "source": "github_bounty",
+    "title": "[BOUNTY $100] \ud83d\udc1c Best-in-Class Integration: CrewAI + Memanto Agentic Memory",
+    "description": "Issue Description:\nThe Challenge: CrewAI agents are powerful, but they often struggle with \"long-term amnesia\" across different sessions or complex workflows. We want to see how Memanto\u2014our open-source agentic memory layer\u2014can provide a permanent, searchable, and context-aware memory for a multi-agent Crew.\n\nThe Goal: Build a compelling, real-world example of a CrewAI \"Crew\" that utilizes Memanto as its primary memory layer to maintain state, remember user preferences, or store long-term task ou",
+    "payout_usd": 100.0,
+    "url": "https://github.com/moorcheh-ai/memanto/issues/37",
+    "tags": [
+      "bounty"
+    ],
+    "deadline": "",
+    "probability": 0.12,
+    "hours_required": 6
+  },
+  {
+    "source": "github_bounty",
+    "title": "[BOUNTY] Claim: <LinkedIn Enrichment (#77), Instagram Intelligence, Social Trend Analytics, Google Maps Lead Gen, Airbnb Market Data, and E-Commerce Monitor.>",
+    "description": "## Bounty Claim\n\n**Which bounty are you claiming?**\n\n### Instagram Intelligence ($200)\n\u200bLinkedIn Enrichment ($100)\n\u200bReddit/Social Trend Analytics ($100)\n\u200bGoogle Maps Lead Gen ($50)\n\u200bAirbnb/Real Estate Data ($75)\n\u200bE-Commerce Monitoring ($75)\n\n## Your Service\n\n**Endpoint URL:** `https://marketplace-service-template--ogeeel513.replit.app/`\n\n**Demo / Proof of work:**\n<!-- Show that it works. A curl command, a screenshot, or a video. -->\n\n```bash\ncurl https://your-service.example.com/api/run?param=va",
+    "payout_usd": 200.0,
+    "url": "https://github.com/bolivian-peru/marketplace-service-template/issues/387",
+    "tags": [
+      "bounty"
+    ],
+    "deadline": "",
+    "probability": 0.12,
+    "hours_required": 6
+  }
+]

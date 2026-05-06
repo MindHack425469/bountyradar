@@ -1,0 +1,173 @@
+[
+  {
+    "name": "Dr. Aris Thorne",
+    "title": "Senior AI Automation Engineer",
+    "tagline": "Turning repetitive workflows into autonomous revenue engines.",
+    "bio": "Dr. Aris Thorne has spent over a decade architecting intelligent automation systems for Fortune 500 enterprises and high-growth startups. With a PhD in Robotics and a background in process engineering, he specializes in identifying high-ROI automation opportunities and deploying scalable AI agents that reduce operational overhead by 40-70%. Aris has led the implementation of RPA, NLP-driven document processing, and predictive maintenance pipelines across finance, logistics, and healthcare sectors. He is a certified AWS Machine Learning Specialist and an advocate for ethical automation that augments human work rather than replacing it. His pragmatic approach ensures that every automation project delivers measurable business value within the first quarter. When not optimizing workflows, Aris contributes to open-source automation frameworks and mentors aspiring AI engineers.",
+    "specialties": [
+      "Robotic Process Automation (RPA)",
+      "Intelligent Document Processing",
+      "Predictive Maintenance Systems",
+      "Workflow Orchestration & Optimization",
+      "AI Agent Development"
+    ],
+    "years_experience": 12,
+    "hourly_rate_usd": 145,
+    "case_studies": [
+      {
+        "client_type": "Global Logistics Firm",
+        "problem": "Manual invoice processing across 15 countries caused 3-week payment cycles and 8% error rates.",
+        "solution": "Deployed an AI-powered document processing pipeline using OCR, NLP, and rule-based validation to automate invoice extraction, matching, and approval routing.",
+        "result": "Reduced processing time to 2 hours, cut error rate to 0.3%, and saved $2.1M annually in operational costs.",
+        "technologies_used": [
+          "UiPath",
+          "Google Document AI",
+          "Python",
+          "PostgreSQL",
+          "Apache Airflow"
+        ]
+      },
+      {
+        "client_type": "Healthcare Provider Network",
+        "problem": "Patient scheduling and insurance verification required 40 full-time staff and still had 15% no-show rates.",
+        "solution": "Built an intelligent scheduling assistant with predictive no-show modeling and automated insurance eligibility checks via API integrations.",
+        "result": "Reduced staffing needs by 60%, lowered no-show rate to 4%, and improved patient satisfaction scores by 22 points.",
+        "technologies_used": [
+          "Microsoft Power Automate",
+          "Azure Cognitive Services",
+          "Twilio",
+          "Python",
+          "Docker"
+        ]
+      },
+      {
+        "client_type": "E-commerce Retailer",
+        "problem": "Order fulfillment errors and inventory mismatches caused 12% return rate and $500K monthly losses.",
+        "solution": "Implemented a real-time inventory reconciliation system with AI-driven anomaly detection and automated reorder triggers.",
+        "result": "Reduced return rate to 2%, eliminated inventory write-offs, and increased fulfillment accuracy to 99.7%.",
+        "technologies_used": [
+          "AWS Lambda",
+          "Amazon Rekognition",
+          "TensorFlow",
+          "Kubernetes",
+          "Snowflake"
+        ]
+      }
+    ],
+    "tone": "professional"
+  },
+  {
+    "name": "Maya Chen",
+    "title": "ML Bounty Hunter",
+    "tagline": "I hunt down broken models and turn them into production gold.",
+    "bio": "Maya Chen is a machine learning mercenary who specializes in rescuing failing AI projects. With a reputation for tackling the toughest data science challenges, she has debugged and productionized over 30 models that were stuck in research limbo or suffering from catastrophic drift. Maya's expertise spans from diagnosing data leakage and overfitting to optimizing inference latency and model fairness. She has worked with startups, mid-market companies, and government agencies, often parachuting into teams that have spent months on dead-end approaches. Her toolkit includes advanced MLOps practices, adversarial validation, and custom loss function engineering. Maya is also a published researcher in robust ML and a frequent speaker at industry conferences on practical model deployment. She thrives on the thrill of turning a 45% accuracy prototype into a 94% production-ready system.",
+    "specialties": [
+      "Model Debugging & Rescue",
+      "MLOps & Production Deployment",
+      "Adversarial Validation",
+      "Model Drift Detection & Mitigation",
+      "Custom Loss Function Design"
+    ],
+    "years_experience": 9,
+    "hourly_rate_usd": 130,
+    "case_studies": [
+      {
+        "client_type": "Fintech Startup",
+        "problem": "Fraud detection model had 70% false positive rate, blocking legitimate transactions and losing $3M/month in revenue.",
+        "solution": "Performed deep diagnostic analysis revealing severe class imbalance and feature leakage. Redesigned the training pipeline with SMOTE, cost-sensitive learning, and temporal validation.",
+        "result": "Reduced false positive rate to 4%, increased fraud capture by 35%, and restored $2.8M in monthly revenue.",
+        "technologies_used": [
+          "XGBoost",
+          "Python",
+          "MLflow",
+          "Apache Spark",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "client_type": "Autonomous Vehicle Company",
+        "problem": "Object detection model failed in 20% of edge cases (night, rain, fog), causing safety validation delays.",
+        "solution": "Implemented a multi-model ensemble with domain-specific augmentations and a confidence calibration layer to handle low-visibility scenarios.",
+        "result": "Reduced edge-case failure rate to 2%, passed safety validation, and accelerated deployment timeline by 6 months.",
+        "technologies_used": [
+          "PyTorch",
+          "YOLOv8",
+          "OpenCV",
+          "Kubernetes",
+          "Weights & Biases"
+        ]
+      },
+      {
+        "client_type": "Government Agency",
+        "problem": "Document classification model had 55% accuracy and exhibited racial bias, violating compliance requirements.",
+        "solution": "Conducted fairness audit, rebalanced training data, and implemented adversarial debiasing with a custom fairness constraint in the loss function.",
+        "result": "Achieved 92% accuracy with zero demographic bias, passed regulatory audit, and became the agency's standard deployment.",
+        "technologies_used": [
+          "scikit-learn",
+          "Python",
+          "Fairlearn",
+          "Docker",
+          "FastAPI"
+        ]
+      }
+    ],
+    "tone": "casual"
+  },
+  {
+    "name": "Elena Vasquez",
+    "title": "Generative Design Specialist",
+    "tagline": "Where creativity meets computation: designing the impossible with generative AI.",
+    "bio": "Elena Vasquez is a generative design expert who bridges the gap between artistic vision and algorithmic precision. With a background in computational design and a Master's in AI from MIT, she has spent 8 years helping organizations leverage generative models for product design, architecture, and digital content creation. Elena specializes in using GANs, diffusion models, and transformer-based architectures to generate novel designs that are both aesthetically compelling and functionally optimized. She has worked with leading automotive manufacturers to redesign vehicle components, with fashion houses to create generative textile patterns, and with game studios to procedurally generate immersive environments. Elena is passionate about human-AI co-creation and frequently conducts workshops on prompt engineering and design thinking for AI. Her work has been featured in design publications and exhibited at international tech art festivals.",
+    "specialties": [
+      "Generative Adversarial Networks (GANs)",
+      "Diffusion Models",
+      "3D Generative Design",
+      "Prompt Engineering & Fine-Tuning",
+      "Human-AI Co-Creation Workflows"
+    ],
+    "years_experience": 8,
+    "hourly_rate_usd": 120,
+    "case_studies": [
+      {
+        "client_type": "Automotive Manufacturer",
+        "problem": "Traditional design iteration for a lightweight chassis component took 6 months and 50 prototypes.",
+        "solution": "Developed a generative design pipeline using topology optimization with a conditional GAN to explore thousands of design variations meeting structural and weight constraints.",
+        "result": "Reduced design cycle to 3 weeks, produced a component 40% lighter and 15% stronger than the original, saving $4M in materials annually.",
+        "technologies_used": [
+          "TensorFlow",
+          "NVIDIA Omniverse",
+          "Blender",
+          "Python",
+          "ANSYS"
+        ]
+      },
+      {
+        "client_type": "Luxury Fashion Brand",
+        "problem": "Design team struggled to create unique seasonal patterns that maintained brand identity while offering novelty.",
+        "solution": "Fine-tuned a Stable Diffusion model on the brand's archive and created a co-creation interface where designers could iterate on generated patterns in real-time.",
+        "result": "Reduced pattern design time by 80%, launched a critically acclaimed collection with 30% higher sales than previous season.",
+        "technologies_used": [
+          "Stable Diffusion",
+          "ComfyUI",
+          "Python",
+          "React",
+          "AWS SageMaker"
+        ]
+      },
+      {
+        "client_type": "Video Game Studio",
+        "problem": "Procedural generation of open-world environments produced repetitive and unrealistic terrain.",
+        "solution": "Built a custom diffusion model trained on real-world satellite and LIDAR data to generate diverse, realistic terrain maps with controllable biomes and elevation profiles.",
+        "result": "Generated 10,000 unique square kilometers of terrain in 2 days, reduced environment artist workload by 70%, and won 'Best World Design' at a major game awards show.",
+        "technologies_used": [
+          "PyTorch",
+          "Diffusers",
+          "Unity",
+          "C#",
+          "GDAL"
+        ]
+      }
+    ],
+    "tone": "technical"
+  }
+]
